@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumo de CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    
+    <h1>RESUMO DE CSS</h1>
+    <nav>
+        <ul>
+            <li><a href="#cascata">Regra da cascata</a></li>
+            <li><a href="#especificidade">Especificidade</a></li>
+            <li><a href="#seletores">Combinação de seletores</a></li>
+            <li><a href="#pseudo">Pseudo-classes</a></li>
+            <li><a href="#display">Display Inline x Block</a></li>
+            <li><a href="#elementos">Elementos Inline e Block</a></li>
+            <li><a href="#margin-padding-border">Margin, Padding e border</a></li>
+            <li><a href="#box-sizing">Box-sizing</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="cascata">
+        <h2>Regra da cascata</h2>
+        <p>A cascata define a ordem de aplicação dos estilos, levando em conta importância, especificidade e ordem no código.</p>
+        <p>O CSS segue a regra da cascata, ou seja, quando várias regras afetam o mesmo elemento...</p>
+        
+    </section>
+
+
+
+    <section id="especificidade">
+        <h2>Especificidade</h2>
+        <p>Especificidade é a "força" de um seletor. Ordem: <strong>ID > Classe > Tag</strong>.</p>
+        <p>A especificidade define o "peso" de cada seletor:</p>
+
+        <ul>
+              <li>Tag - especificidade baixa.</li>
+              <li>Classe - especificidade média.</li>
+              <li>Id - especificidade alta.</li>
+        </ul>
+    </section>
+
+    <section id="seletores">
+        <h2>Combinação de seletores</h2>
+        <div>
+            <p><strong>.primeiro h1</strong> - Seleciona todos os h1 dentro de .primeiro.</p>
+            <p><strong>.primeira > h1</strong> - Seleciona apenas o h1 filho direto.</p>
+            <p><strong>.primeira h1 + h1</strong> - Seleciona o h1 imediatamente após outro h1.</p>
+        </div>
+    </section>
+
+    <section id="pseudo">
+        <h2>Pseudo-classes</h2>
+        <ul>
+            <li><code>:first-child</code> - primeiro filho de um elemento.</li>
+            <li><code>:last-child</code> - último filho de um elemento.</li>
+            <li><code>:nth-child(n)</code> - seleciona pela posição.</li>
+            <li><code>:nth-of-type(n)</code> - seleciona pela posição e tipo.</li>
+        </ul>
+    </section>
+
+     <section id="display">
+        <h2>Diferença entre Inline e Block</h2>
+
+        <p><strong>Block:</strong> ocupa toda largura, aceita width/height, quebra linha.</p>
+        <p><strong>Inline:</strong> ocupa apenas o necessário, não aceita width/height, não quebra linha.</p>
+     </section>
+     
+     <section id="elementos">
+        <h2>Elemntos Inline x Block</h2>
+        <ul>
+            <li><strong>Block:</strong> div, p, h1-h6, ul, li, section.</li>
+            <li><strong>Inline:</strong> span, a, strong, em, img.</li>
+        </ul>
+     </section>
+
+     <section id="margin-padding-border">
+        <h2>Margin, Padding e Border</h2>
+        <p>São propriedades que controlam espaçamento e bordas do elemento.</p>
+        <p>Margin é o espaço externo, Padding o espaço interno, Border é a borda do elemento.</p>
+        <ul>
+            <li><strong>1 valor:</strong> todos os lados iguais.</li>
+            <li><strong>2 valores:</strong> cima/baixo e esquerda/direita.</li>
+            <li><strong>3 valores:</strong> cima, laterais e baixo.</li>
+            <li><strong>4 valores:</strong> topo, direita, baixo, esquerda.</li>
+            <li><code>margin: 10px;</code></li>
+            <li><code>margin: 10px 20px;</code></li>
+            <li><code>margin: 10px 20px 30px;</code></li>
+            <li><code>margin: 10px 20px 30px 40px;</code></li>
+
+        </ul>
+     </section>
+
+     <section id="Box-sizing">
+        <h2>Box-sizing: Border-box</h2>
+        <p>Inclui o padding e a borda dentro do cálculo da largura e altura do elemento.</p>
+        <p>Com <code>box-sizing: border-box;</code> o tamanho total do elemento considera borda e padding.</p>
+     </section>
+
+     <footer>
+        <p>Site desenvolvido como lição de revisão sobre CSS</p>
+     </footer>
+ 
+
+</main>
+</body>
+</html>

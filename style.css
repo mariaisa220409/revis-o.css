@@ -1,0 +1,115 @@
+body {
+    font-family: "Fira Code", Consolas, monospace;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    line-height: 1.6;
+}
+
+header {
+    background: #252526; 
+    color: #569CD6;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #333;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: rgb(230, 130, 147);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #4FC1FF;
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #252526;
+    border: 1px solid #333;
+    border-radius: 6px;
+}
+
+h1, h2, h3 {
+    font-family: "Fira Code", monospace;
+}
+
+h1 {
+    color: #4EC9B0; 
+}
+
+#cascata h2 {
+    color: #569CD6; 
+}
+
+#especificidade h2 {
+    color: #C586C0; 
+}
+
+#seletores h2 {
+    color: #CE9178;
+}
+
+#pseudo h2 {
+    color: #DCDCAA; 
+}
+
+#display h2 {
+    color: #4EC9B0; 
+}
+
+#margin-padding-border h2 {
+    color: #9CDCFE; 
+}
+
+#Box-sizing h2 {
+    color: #6A9955; 
+}
+
+code {
+    background: #1e1e1e;
+    color: #9CDCFE;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "Fira Code", monospace;
+    font-size: 0.95em;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+footer {
+    text-align: center;
+    background: #252526;
+    color: pink;
+    padding: 12px;
+    margin-top: 20px;
+    font-size: 0.9em;
+    border-top: 2px solid #333;
+}
